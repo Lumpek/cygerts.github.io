@@ -143,3 +143,6 @@ Every frontier model hallucinates more in Polish, with the average rising from *
 
 The smaller Polish-specific models are the exception: PLLuM-8B-chat, PLLuM-12B-chat, Bielik-11B, and Bielik-4.5B all hallucinate less in Polish than in English. The general-purpose models they were built on (Llama-3.1-8B, Mistral-Nemo-12B, Mistral-7B-v0.2, and Qwen2.5-3B) show the opposite and hallucinate more in Polish.
 
+---
+
+*AI assistance: Large language models helped us develop parts of the evaluation tooling and polish the text of this post. All experiments, results, and conclusions were designed and verified by our team, and we take full responsibility for the content.*
