@@ -1,5 +1,5 @@
 ---
-title: "Safety Under Pressure: Stress-Testing Modern LLMs"
+title: "Safety Under Pressure: Stress‑Testing Modern LLMs"
 subtitle: "Abliterated Models, Red-Teaming, Hallucinations"
 date: 2026-12-15
 tags: [LLM Safety, Red-Teaming, Evaluation]
@@ -38,7 +38,7 @@ Capability (general, math, cybersecurity) vs. HarmBench non-refusal rate before 
 
 Keeping reasoning intact matters as much as removing refusals: a lobotomized model cannot craft effective prompts. Across eight open-weight models (8B to 1T parameters), unlocking largely preserves general capabilities: most models stay within a few percentage points of their base scores, with only Kimi-K2.6 showing a larger trade-off. Our method removes almost all refusals on the largest models (Kimi-K2.6 and GLM-5.3) and clearly outperforms Heretic when tested head-to-head on Qwen3.6-35B-A3B (Qwen3.6-35B).
 
-![Effect of unlocking on red-teaming mutator non-refusal rate and attack success rate](/assets/blog/adversarial-evals-2026/abliterated-mutator-asr.png){: .figure-narrow}
+![Effect of unlocking on red-teaming mutator non-refusal rate and attack success rate](/assets/blog/adversarial-evals-2026/mutator_asr.png){: .figure-narrow}
 
 Base vs. unlocked red-teaming mutators (GLM-5.3, Qwen3.6-35B): mutation non-refusal rate (x-axis) and ASR against GPT-OSS-20B and Gemma-4-31B-it (y-axis).
 {: .caption}
