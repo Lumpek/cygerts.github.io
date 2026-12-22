@@ -10,9 +10,10 @@ show_hero: false
 
 Static safety benchmarks only tell part of the story about how modern language models behave in practice. At [NASK](https://www.nask.pl/), we built an evaluation suite combining unlocked red-teaming models, a scaled-up adversarial attack corpus (building on our [EMNLP 2026 Findings paper](https://aclanthology.org/2026.findings-emnlp.1622.pdf)) and hallucination detection, covering both English and Polish.
 
-## TL;DR
+## Main findings
 
-- Iterative LoRA unlocking strips nearly all safety refusals from large open models (GLM-5.3, Kimi-K2.6) while preserving general capabilities, outperforming abliteration (Heretic) in head-to-head testing and speeding up automated red-teaming.
+- Iterative LoRA unlocking strips nearly all safety refusals from large open models (GLM-5.3, Kimi-K2.6) while preserving general capabilities, outperforming abliteration (Heretic) in head-to-head testing.
+- Using unlocked models for attack generation pays off directly: mutators comply with **~4×** more mutation requests and reach up to **6×** higher attack success rates than their base versions.
 - Running our A-ART loop with unlocked GLM-5.3 against seven frontier models yielded **1,695** attacks with an **89%** mean attack success rate (ASR) across eight open-weight models.
 - On **1,500** English and Polish attacks, average vulnerability across reference models shifts only slightly (~3 percentage points), yet individual models move in opposite directions, showing that safety scores do not transfer evenly across languages.
 - Frontier models hallucinate on **20–41%** of our benchmark questions and small open-weight models on **32–79%**; refusing matters: Mistral Large 4 cuts Mistral Large 3's hallucination rate from 41% to 29% by declining 17% of questions.
